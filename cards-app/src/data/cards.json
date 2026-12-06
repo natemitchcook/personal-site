@@ -91,7 +91,7 @@
     ],
     "welcome": {
       "headline": "100,000 Chase points",
-      "detail": "After $6,000 in purchases in the first 3 months. Public offer; a referral application may show different terms. Referral offer could not be verified on November 29, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "After $6,000 in purchases in the first 3 months. Public offer; a referral application may show different terms. Referral offer could not be verified on December 6, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
     },
     "referralUrl": "https://www.referyourchasecard.com/19y/BSE5VI162U"
   },
@@ -247,7 +247,7 @@
     ],
     "welcome": {
       "headline": "As high as 100,000 Amex points",
-      "detail": "After $8,000 in purchases in the first 6 months. Apply to learn your personalized offer; it may be lower or unavailable. Referral offer could not be verified on November 29, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "After $8,000 in purchases in the first 6 months. Apply to learn your personalized offer; it may be lower or unavailable. Referral offer could not be verified on December 6, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
     },
     "referralUrl": "https://americanexpress.com/en-us/referral/gold-card?ref=NATHACqMg9&XL=MIMNS"
   },
@@ -325,6 +325,11 @@
         "Amex-reported average suite value includes breakfast, an on-property credit, 4 p.m. checkout and possible upgrades. Actual value varies; do not add the full figure automatically to the hotel credit."
       ],
       [
+        "Airbnb Experiences credit",
+        "Up to $250 after an eligible booking",
+        "Book an eligible prepaid Airbnb Luxe stay through Amex Travel to unlock up to $250 in statement credits on eligible Airbnb Experiences for the rest of that calendar year. Booking-dependent; do not count automatically."
+      ],
+      [
         "Hotel elite status",
         "Value varies",
         "Enrollment for Hilton Honors Gold, Marriott Bonvoy Gold Elite and Leading Hotels of the World Leaders Club Sterling; upgrades and perks depend on availability."
@@ -340,9 +345,9 @@
         "Statement credit on a qualifying full-price bike purchase at Equinox+; a 12-month Equinox+ membership is required. This benefit ends February 1, 2027. Count only if buying a bike."
       ],
       [
-        "Flights and prepaid hotels",
+        "Flights, hotels and Airbnb",
         "5× Membership Rewards points",
-        "Eligible flights booked directly or through Amex Travel, up to $500,000 per calendar year; prepaid hotels booked through Amex Travel."
+        "Eligible flights booked directly or through Amex Travel, up to $500,000 per calendar year; prepaid hotels and eligible short-term rentals booked with Airbnb through Amex Travel."
       ],
       [
         "Hotel, cruise and flight programs",
@@ -377,7 +382,7 @@
     ],
     "welcome": {
       "headline": "As high as 175,000 Amex points",
-      "detail": "After $12,000 in purchases in the first 6 months. Apply to learn your personalized offer; it may be lower or unavailable. Referral offer could not be verified on November 29, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "After $12,000 in purchases in the first 6 months. Apply to learn your personalized offer; it may be lower or unavailable. Referral offer could not be verified on December 6, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
     },
     "referralUrl": "https://americanexpress.com/en-us/referral/platinum-card?ref=NATHAC7QXK&XL=MIMNS"
   },
@@ -401,7 +406,7 @@
       [
         "Flexible Bilt Cash option",
         "4% Bilt Cash on everyday spend",
-        "Choose instead of housing-only rewards. Bilt Cash can be used in the Bilt ecosystem or redeemed at $30 per 1,000 points to unlock up to 1× on housing."
+        "Available for accounts opened before January 1, 2027. Bilt Cash can be used in the Bilt ecosystem or redeemed at $30 per 1,000 points to unlock up to 1× on housing. To retain this option after the first card anniversary on or after January 1, 2027, make a Legacy Election before that anniversary; otherwise the account transitions to housing-only rewards."
       ],
       [
         "Everyday earning",
@@ -411,7 +416,7 @@
     ],
     "welcome": {
       "headline": "$100 in Bilt Cash",
-      "detail": "Awarded when approved, for eligible Bilt ecosystem redemptions; it is not cash back. Referral offer could not be verified on November 29, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "Awarded when approved, for eligible Bilt ecosystem redemptions; it is not cash back. Referral offer could not be verified on December 6, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
     },
     "referralUrl": "https://www.bilt.com/card?invite=KRZSF27J"
   },
@@ -424,12 +429,12 @@
       [
         "Bilt Travel Hotel credit",
         400,
-        "Two $200 credits per year on qualifying Bilt Travel Portal hotel bookings; each stay requires at least two nights."
+        "For accounts opened before January 1, 2027: two $200 credits per calendar year on qualifying Bilt Travel Portal hotel bookings; each stay requires at least two nights. At the first card anniversary on or after January 1, 2027, this and the $200 annual Bilt Cash are replaced by $600 annual Bilt Cash unless you make a Legacy Election."
       ],
       [
         "Annual Bilt Cash",
         200,
-        "Deposited at approval and each January 1 for eligible Bilt ecosystem redemptions, not cash back. Each deposit lasts 12 months and expires at the end of that month."
+        "For accounts opened before January 1, 2027: credited at account opening and each card anniversary for eligible Bilt ecosystem redemptions, not cash back. At the first card anniversary on or after January 1, 2027, this and the hotel credit are replaced by $600 annual Bilt Cash unless you make a Legacy Election."
       ]
     ],
     "extras": [
@@ -451,7 +456,7 @@
       [
         "Flexible Bilt Cash option",
         "4% Bilt Cash on everyday spend",
-        "Choose instead of housing-only rewards. You may spend Bilt Cash across the ecosystem or use $30 to unlock 1,000 housing points, up to 1×. Do not count it twice."
+        "Available for accounts opened before January 1, 2027. You may spend Bilt Cash across the ecosystem or use $30 to unlock 1,000 housing points, up to 1×. To retain it after the first card anniversary on or after January 1, 2027, make a Legacy Election before that anniversary. Do not count it twice."
       ],
       [
         "Everyday and partner earning",
@@ -461,7 +466,7 @@
       [
         "Rent Day",
         "Up to 1,000 bonus points / month",
-        "On the first of each month, eligible everyday purchases earn double points (4× on Palladium); housing payments excluded."
+        "On the first of each month through January 1, 2027 under the current promotion, eligible everyday purchases earn double points (4× on Palladium); housing payments and other exclusions apply."
       ],
       [
         "Transfer partners",
@@ -486,7 +491,7 @@
     ],
     "welcome": {
       "headline": "50,000 Bilt points + Gold status",
-      "detail": "$4,000 in eligible purchases excluding housing in the first 90 days. Also $300 Bilt Cash upon approval; this is distinct from the recurring $200 annual Bilt Cash. Referral offer could not be verified on November 29, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "$4,000 in eligible purchases excluding housing in the first 90 days. Also $300 Bilt Cash upon approval; this is distinct from the recurring annual Bilt Cash. Referral offer could not be verified on December 6, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
     },
     "referralUrl": "https://www.bilt.com/card?invite=KRZSF27J"
   }
