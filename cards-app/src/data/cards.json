@@ -91,7 +91,7 @@
     ],
     "welcome": {
       "headline": "100,000 Chase points",
-      "detail": "After $6,000 in purchases in the first 3 months. Public offer; a referral application may show different terms. Referral offer could not be verified on December 6, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "After $6,000 in purchases in the first 3 months. Public offer; a referral application may show different terms. Referral offer could not be verified on December 13, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
     },
     "referralUrl": "https://www.referyourchasecard.com/19y/BSE5VI162U"
   },
@@ -165,7 +165,7 @@
       [
         "Everyday earning",
         "2× miles / $1",
-        "2× other purchases; 10× hotels and rental cars and 5× flights and vacation rentals booked through Capital One Travel. Redemption value varies."
+        "2× other purchases; 10× hotels and rental cars and 5× flights, vacation rentals and activities booked through Capital One Travel; 5× Capital One Entertainment purchases. Redemption value varies."
       ]
     ],
     "welcome": {
@@ -176,15 +176,10 @@
   "venture": {
     "name": "Capital One Venture",
     "fee": 95,
-    "subtitle": "Its headline hotel credit applies in the first year only.",
+    "subtitle": "A straightforward travel card with elevated portal and entertainment earning.",
     "url": "https://www.capitalone.com/credit-cards/venture/",
     "perks": [],
     "extras": [
-      [
-        "First-year stays credit",
-        "Up to $300 / first year",
-        "Eligible hotel or vacation-rental bookings through Capital One Travel; not recurring."
-      ],
       [
         "Global Entry / TSA PreCheck",
         "Up to $120 / application",
@@ -198,12 +193,12 @@
       [
         "Everyday earning",
         "2× miles / $1",
-        "2× miles on every purchase; 5× on hotels, vacation rentals and rental cars booked through Capital One Travel. Dollar value depends on spend and redemption."
+        "2× miles on every purchase; 5× on hotels, vacation rentals, rental cars and activities booked through Capital One Travel; 5× Capital One Entertainment purchases. Dollar value depends on spend and redemption."
       ]
     ],
     "welcome": {
       "headline": "75,000 Capital One miles",
-      "detail": "After $4,000 in purchases in the first 3 months. The separate first-year $300 Capital One Travel Stays credit appears under other benefits. Not eligible if you received a Venture or Venture X new-cardmember bonus in the past 48 months."
+      "detail": "After $4,000 in purchases in the first 3 months. Not eligible if you received a Venture or Venture X new-cardmember bonus in the past 48 months."
     }
   },
   "gold": {
@@ -247,7 +242,7 @@
     ],
     "welcome": {
       "headline": "As high as 100,000 Amex points",
-      "detail": "After $8,000 in purchases in the first 6 months. Apply to learn your personalized offer; it may be lower or unavailable. Referral offer could not be verified on December 6, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "After $8,000 in purchases in the first 6 months. Apply to learn your personalized offer; it may be lower or unavailable. Referral offer could not be verified on December 13, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
     },
     "referralUrl": "https://americanexpress.com/en-us/referral/gold-card?ref=NATHACqMg9&XL=MIMNS"
   },
@@ -382,7 +377,7 @@
     ],
     "welcome": {
       "headline": "As high as 175,000 Amex points",
-      "detail": "After $12,000 in purchases in the first 6 months. Apply to learn your personalized offer; it may be lower or unavailable. Referral offer could not be verified on December 6, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "After $12,000 in purchases in the first 6 months. Apply to learn your personalized offer; it may be lower or unavailable. Referral offer could not be verified on December 13, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
     },
     "referralUrl": "https://americanexpress.com/en-us/referral/platinum-card?ref=NATHAC7QXK&XL=MIMNS"
   },
@@ -416,7 +411,7 @@
     ],
     "welcome": {
       "headline": "$100 in Bilt Cash",
-      "detail": "Awarded when approved, for eligible Bilt ecosystem redemptions; it is not cash back. Referral offer could not be verified on December 6, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "Awarded when approved, for eligible Bilt ecosystem redemptions; it is not cash back. Referral offer could not be verified on December 13, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
     },
     "referralUrl": "https://www.bilt.com/card?invite=KRZSF27J"
   },
@@ -491,7 +486,7 @@
     ],
     "welcome": {
       "headline": "50,000 Bilt points + Gold status",
-      "detail": "$4,000 in eligible purchases excluding housing in the first 90 days. Also $300 Bilt Cash upon approval; this is distinct from the recurring annual Bilt Cash. Referral offer could not be verified on December 6, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "$4,000 in eligible purchases excluding housing in the first 90 days. Also $300 Bilt Cash upon approval; this is distinct from the recurring annual Bilt Cash. Referral offer could not be verified on December 13, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
     },
     "referralUrl": "https://www.bilt.com/card?invite=KRZSF27J"
   }
