@@ -14,7 +14,7 @@
       [
         "The Edit hotel credit",
         500,
-        "Up to $250 per prepaid stay, twice yearly. Two-night minimum through Chase Travel; compare rates."
+        "Up to $250 per prepaid stay and $500 per calendar year. Stays must be at least two nights through Chase Travel; credited amounts do not earn points."
       ],
       [
         "Sapphire Exclusive Tables dining",
@@ -91,7 +91,7 @@
     ],
     "welcome": {
       "headline": "100,000 Chase points",
-      "detail": "After $6,000 in purchases in the first 3 months. Public offer; a referral application may show different terms. Referral offer could not be verified on December 13, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "After $6,000 in purchases in the first 3 months. Unavailable to current Reserve cardholders; prior cardholders or bonus recipients may not qualify. This is the public offer. Referral terms could not be verified on December 27, 2026; check your application."
     },
     "referralUrl": "https://www.referyourchasecard.com/19y/BSE5VI162U"
   },
@@ -104,7 +104,7 @@
       [
         "Chase Travel hotel credit",
         100,
-        "Eligible hotels booked through Chase Travel each account anniversary year."
+        "Eligible hotels booked through Chase Travel each account anniversary year; credited purchases do not earn points."
       ],
       [
         "DoorDash promo",
@@ -136,7 +136,7 @@
     ],
     "welcome": {
       "headline": "75,000 Chase points",
-      "detail": "After $5,000 in purchases in the first 3 months."
+      "detail": "After $5,000 in purchases in the first 3 months. Unavailable to current Preferred cardholders; prior cardholders or bonus recipients may not qualify."
     }
   },
   "venturex": {
@@ -148,7 +148,7 @@
       [
         "Capital One Travel credit",
         300,
-        "Annual credit for bookings through Capital One Travel, not a general travel statement credit."
+        "Use at checkout in Capital One Travel, not as a general travel statement credit. Expires the day before the next account anniversary; the credit does not earn miles."
       ]
     ],
     "extras": [
@@ -161,6 +161,11 @@
         "Airport lounges",
         "Your use determines value",
         "Primary cardholder access to Capital One Lounges, Landings and enrolled Priority Pass. Priority Pass guests cost $35 each per visit; additional cardholder lounge access costs $125 annually."
+      ],
+      [
+        "Global Entry / TSA PreCheck",
+        "Up to $120 / 4 years",
+        "Reimburses the first eligible application fee charged to the account in each four-year period."
       ],
       [
         "Everyday earning",
@@ -182,8 +187,8 @@
     "extras": [
       [
         "Global Entry / TSA PreCheck",
-        "Up to $120 / application",
-        "Eligible application fee reimbursement, subject to issuer terms."
+        "Up to $120 / 4 years",
+        "Reimburses the first eligible application fee charged to the account in each four-year period."
       ],
       [
         "Lifestyle Collection",
@@ -242,7 +247,7 @@
     ],
     "welcome": {
       "headline": "As high as 100,000 Amex points",
-      "detail": "After $8,000 in purchases in the first 6 months. Apply to learn your personalized offer; it may be lower or unavailable. Referral offer could not be verified on December 13, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "After $8,000 in purchases in the first 6 months. This is the public maximum; your offer may be lower or unavailable. Referral terms could not be verified on December 27, 2026; check your application."
     },
     "referralUrl": "https://americanexpress.com/en-us/referral/gold-card?ref=NATHACqMg9&XL=MIMNS"
   },
@@ -255,7 +260,7 @@
       [
         "Lodging credit",
         600,
-        "$300 Jan–Jun and $300 Jul–Dec on eligible prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe bookings through Amex Travel. The Hotel Collection requires two nights; Fine Hotels + Resorts will also require two nights starting January 1, 2027."
+        "$300 Jan–Jun and $300 Jul–Dec on eligible prepaid Fine Hotels + Resorts, The Hotel Collection or Airbnb Luxe bookings through Amex Travel. The Hotel Collection and Airbnb Luxe require two consecutive nights; Fine Hotels + Resorts bookings require two nights starting January 1, 2027."
       ],
       [
         "Resy dining credit",
@@ -377,7 +382,7 @@
     ],
     "welcome": {
       "headline": "As high as 175,000 Amex points",
-      "detail": "After $12,000 in purchases in the first 6 months. Apply to learn your personalized offer; it may be lower or unavailable. Referral offer could not be verified on December 13, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "After $12,000 in purchases in the first 6 months. This is the public maximum; your offer may be lower or unavailable. Referral terms could not be verified on December 27, 2026; check your application."
     },
     "referralUrl": "https://americanexpress.com/en-us/referral/platinum-card?ref=NATHAC7QXK&XL=MIMNS"
   },
@@ -396,7 +401,7 @@
       [
         "Housing rewards",
         "Up to 1.25× points",
-        "Housing-only choice scales with everyday card spending; another choice uses Bilt Cash to unlock up to 1×."
+        "Housing-only rewards scale with eligible spending in the same billing cycle, with 250 points for an eligible housing payment below the 25% spending threshold. This is the only option for card offers accepted on or after January 1, 2027."
       ],
       [
         "Flexible Bilt Cash option",
@@ -411,7 +416,7 @@
     ],
     "welcome": {
       "headline": "$100 in Bilt Cash",
-      "detail": "Awarded when approved, for eligible Bilt ecosystem redemptions; it is not cash back. Referral offer could not be verified on December 13, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "Public offer at account opening, for eligible Bilt redemptions, not cash back. Current or former Bilt Card 2.0 holders and prior Bilt Card 2.0 bonus recipients do not qualify. Referral terms could not be verified on December 27, 2026; check your application."
     },
     "referralUrl": "https://www.bilt.com/card?invite=KRZSF27J"
   },
@@ -424,12 +429,19 @@
       [
         "Bilt Travel Hotel credit",
         400,
-        "For accounts opened before January 1, 2027: two $200 credits per calendar year on qualifying Bilt Travel Portal hotel bookings; each stay requires at least two nights. At the first card anniversary on or after January 1, 2027, this and the $200 annual Bilt Cash are replaced by $600 annual Bilt Cash unless you make a Legacy Election."
+        "Two $200 credits per calendar year on qualifying Bilt Travel Portal hotel bookings of at least two nights. Unused hotel credit expires when you switch to the refreshed benefits."
       ],
       [
         "Annual Bilt Cash",
         200,
-        "For accounts opened before January 1, 2027: credited at account opening and each card anniversary for eligible Bilt ecosystem redemptions, not cash back. At the first card anniversary on or after January 1, 2027, this and the hotel credit are replaced by $600 annual Bilt Cash unless you make a Legacy Election."
+        "Credited at account opening and at each card anniversary under the original benefits. For eligible Bilt redemptions, not cash back."
+      ]
+    ],
+    "refreshedPerks": [
+      [
+        "Annual Bilt Cash",
+        600,
+        "For eligible Bilt redemptions, not cash back. You can use up to $200 of this balance toward eligible Bilt Travel Portal hotel bookings twice per year. That is not a separate credit. Bilt Cash expires at month-end 12 months after you earn it."
       ]
     ],
     "extras": [
@@ -486,7 +498,7 @@
     ],
     "welcome": {
       "headline": "50,000 Bilt points + Gold status",
-      "detail": "$4,000 in eligible purchases excluding housing in the first 90 days. Also $300 Bilt Cash upon approval; this is distinct from the recurring annual Bilt Cash. Referral offer could not be verified on December 13, 2026; the offer above is public context, not a confirmed referral offer. Review your application terms."
+      "detail": "Public offer after $4,000 in eligible non-housing purchases in the first 90 days, plus $300 Bilt Cash at account opening. Current or former Bilt Card 2.0 holders and prior Bilt Card 2.0 bonus recipients do not qualify. Referral terms could not be verified on December 27, 2026; check your application."
     },
     "referralUrl": "https://www.bilt.com/card?invite=KRZSF27J"
   }
