@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Consulting &amp; Custom Software | Nate Cook</title>
+  <meta name="description" content="Nate Cook helps businesses understand their workflows, adopt useful AI tools and build custom software. Book a free 30-minute consultation.">
+  <link rel="canonical" href="https://natemitchcook.com/services">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <style>
+    :root {color-scheme:light;--ink:#171717;--body:#525252;--muted:#737373;--line:#e5e5e5;--wash:#f5f5f5;--paper:#fff}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-padding-top:24px}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    .container{max-width:900px;margin:0 auto;padding:40px 24px 64px}
+    h1,h2,h3,p{margin:0}
+    h1,h2,h3{font-weight:500;letter-spacing:-.025em;line-height:1.22}
+    h1{font-size:clamp(30px,5.25vw,48px);max-width:660px;letter-spacing:-.045em}
+    h2{font-size:26px;letter-spacing:-.03em}
+    h3{font-size:18px}
+    p{color:var(--body)}
+    a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:4px}
+    a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+    .skip{position:absolute;top:8px;left:8px;transform:translateY(-150%);background:var(--paper);padding:12px;z-index:10}
+    .skip:focus{transform:none}
+    header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 0 20px;border-bottom:1px solid var(--line)}
+    .wordmark{font-size:16px;font-weight:600;text-decoration:none;letter-spacing:-.025em}
+    header nav{display:flex;align-items:center;gap:24px;font-size:14px}
+    header nav a{text-decoration:none}
+    header nav a:hover{text-decoration:underline}
+    .hero{padding:64px 0 40px;display:grid;grid-template-columns:minmax(0,1fr) 132px;gap:32px;align-items:center}
+    .eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+    .lead{font-size:18px;line-height:1.65;max-width:620px;margin-top:20px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin-top:28px}
+    .button{display:inline-flex;min-height:48px;align-items:center;justify-content:center;border:1px solid var(--ink);border-radius:6px;padding:12px 20px;background:var(--ink);color:var(--paper);font-size:15px;font-weight:500;text-decoration:none}
+    .button:hover{background:#525252;border-color:#525252}
+    .subtle{font-size:14px;color:var(--muted)}
+    .portrait{width:132px;height:132px;object-fit:cover;border-radius:50%}
+    .proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:24px 0 28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .proof strong{display:block;font-size:24px;font-weight:500;letter-spacing:-.03em;line-height:1.2}
+    .proof span{display:block;color:var(--body);font-size:14px;margin-top:8px;line-height:1.45}
+    section{padding:52px 0;border-bottom:1px solid var(--line)}
+    .section-intro{max-width:620px;margin-top:12px}
+    .services{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:0}
+    .services li{display:grid;grid-template-columns:48px minmax(0,1fr) 1.22fr;gap:16px;padding:20px 0;border-top:1px solid var(--line);align-items:start}
+    .num{font-size:13px;font-variant-numeric:tabular-nums;color:var(--muted);padding-top:3px}
+    .services li p{font-size:15px;line-height:1.6}
+    .workflow{padding:24px;background:var(--wash);border-radius:8px;margin-top:28px}
+    .workflow figcaption{font-size:13px;font-weight:600;margin-bottom:20px}
+    .flow{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0;margin:0}
+    .flow li{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:16px;min-width:0}
+    .flow .stage{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:8px}
+    .flow strong{display:block;font-size:15px;font-weight:500;margin-bottom:4px}
+    .flow p{font-size:14px;line-height:1.45}
+    .examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:28px 0 0}
+    .examples p{font-size:14px;line-height:1.55;margin-top:8px}
+    .about{display:grid;grid-template-columns:1fr 1.6fr;gap:32px;align-items:start}
+    .about p+p{margin-top:12px}
+    .about a{display:inline-block;margin-top:16px;font-size:14px;font-weight:500}
+    .consult{border:0;padding:48px 0 0}
+    .consult-card{background:var(--ink);color:var(--paper);padding:32px;border-radius:8px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+    .consult-card .eyebrow,.consult-card p{color:#e5e5e5}
+    .consult-card p{font-size:15px;max-width:520px;margin-top:12px}
+    .consult-card .button{background:var(--paper);color:var(--ink);border-color:var(--paper);white-space:normal;text-align:center}
+    .consult-card .button:hover{background:var(--line)}
+    .consult-card .button:focus-visible{outline-color:var(--paper)}
+    footer{padding-top:28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+    @media(max-width:640px){
+      .container{padding:24px 20px 40px}
+      header nav{gap:16px} .hero{padding:40px 0 32px;display:flex;flex-direction:column-reverse;align-items:flex-start;gap:20px}
+      .portrait{width:84px;height:84px}.eyebrow{margin-bottom:12px}.lead{font-size:16px;margin-top:16px}
+      .actions{margin-top:24px}.proof{gap:12px;padding:20px 0}.proof strong{font-size:22px}.proof span{font-size:13px}
+      section{padding:36px 0} h2{font-size:22px}
+      .services li{grid-template-columns:32px 1fr;gap:6px 12px;padding:16px 0}
+      .services li p{grid-column:2}
+      .workflow{padding:16px;margin:24px 0 0}.flow{grid-template-columns:1fr}
+      .examples{grid-template-columns:1fr;gap:20px}.about{grid-template-columns:1fr;gap:12px}
+      .consult{padding-top:32px}.consult-card{padding:24px;grid-template-columns:1fr;gap:20px}.consult-card .button{justify-self:start}
+    }
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="container">
+  <header>
+    <a class="wordmark" href="/">Nate Cook</a>
+    <nav aria-label="Main navigation"><a href="#work">Services</a><a href="#consultation">Consultation</a></nav>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Independent AI consulting</p>
+        <h1>Make the work you already do easier.</h1>
+        <p class="lead">I help businesses understand their daily workflows, adopt the right AI tools and build custom software that makes work faster, more accurate and easier to manage.</p>
+        <div class="actions"><a class="button" href="#consultation">Free 30-minute consultation</a><span class="subtle">Bring one workflow you want to improve.</span></div>
+      </div>
+      <img class="portrait" src="/profile.png" alt="Nate Cook" width="132" height="132">
+    </div>
+    <div class="proof" aria-label="Experience highlights">
+      <div><strong>15 years</strong><span>Building software and products</span></div>
+      <div><strong>8+ teams</strong><span>Enterprise AI adoption experience</span></div>
+      <div><strong>NYC based</strong><span>Working with businesses remotely</span></div>
+    </div>
+    <section id="work" aria-labelledby="services-heading">
+      <h2 id="services-heading">How I can help</h2>
+      <p class="section-intro">We'll start with how your business actually runs. Then we'll decide whether a tool you already have, a new service or custom software is the best fit.</p>
+      <ol class="services">
+        <li><span class="num">01</span><h3>Workflow discovery</h3><p>Find where time is lost, errors happen and information gets stuck. Prioritize the changes worth making.</p></li>
+        <li><span class="num">02</span><h3>AI adoption</h3><p>Choose and configure tools for your team, connect existing systems and establish practical guidance for using AI responsibly.</p></li>
+        <li><span class="num">03</span><h3>Custom software</h3><p>Build and test purpose-built agents, automations, integrations and internal applications when existing tools are not enough.</p></li>
+      </ol>
+    </section>
+    <section aria-labelledby="examples-heading">
+      <h2 id="examples-heading">What that could look like</h2>
+      <p class="section-intro">For a team handling incoming requests, AI can organize the information while people remain responsible for the important decisions.</p>
+      <figure class="workflow">
+        <figcaption>Example workflow · incoming project requests</figcaption>
+        <ol class="flow">
+          <li><span class="stage">01 · Receive</span><strong>Email &amp; documents</strong><p>Collect the request and supporting files.</p></li>
+          <li><span class="stage">02 · Prepare</span><strong>Structured draft</strong><p>Extract details, flag gaps and attach sources.</p></li>
+          <li><span class="stage">03 · Review</span><strong>Human decision</strong><p>Approve, correct and pass the request into your existing system.</p></li>
+        </ol>
+      </figure>
+      <ul class="examples">
+        <li><h3>Operations &amp; finance</h3><p>Summarize documents, prepare estimates and reconcile information across tools.</p></li>
+        <li><h3>Customer experience</h3><p>Answer common questions from approved information and route requests to the right people.</p></li>
+        <li><h3>Internal knowledge</h3><p>Help employees find reliable answers in company documents, with the right access controls.</p></li>
+      </ul>
+    </section>
+    <section class="about" aria-labelledby="about-heading">
+      <div><p class="eyebrow">About me</p><h2 id="about-heading">A product builder who also writes the software.</h2></div>
+      <div><p>I'm Nate Cook. I've spent 15 years building software and leading products, including AI platforms, developer tools, experimentation systems and enterprise adoption.</p><p>Growing up around my family's restaurant business taught me what good service looks like. I bring that perspective to technology: understand the problem, build something useful and measure whether it actually helps.</p><p>I work independently and tailor each engagement to the business and its goals.</p><a href="/">View my experience and projects &rarr;</a></div>
+    </section>
+    <section id="consultation" class="consult" aria-labelledby="consultation-heading">
+      <div class="consult-card">
+        <div><p class="eyebrow">Free · 30 minutes · Remote</p><h2 id="consultation-heading">Let's talk about your workflow.</h2><p>Tell me what your team does today and where you want things to work better. We'll explore what makes sense and whether I can help.</p></div>
+        <a class="button" href="https://calendly.com/natemitchcook/30min">Book your free consultation &rarr;</a>
+      </div>
+    </section>
+  </main>
+  <footer><span>Nate Cook · New York, NY</span><a href="/">Personal website</a></footer>
+</div>
+</body>
+</html>
