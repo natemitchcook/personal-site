@@ -213,7 +213,7 @@
 <a href="#main" class="skip">Skip to content</a>
 <header><div class="wrap mast">
   <a href="https://natemitchcook.com/" class="brand"><img src="/profile.png" width="44" height="44" alt="">Nate Cook</a>
-  <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a class="action small" href="https://calendly.com/natemitchcook/30min" target="_blank" rel="noopener">Book a free call</a></nav>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a class="action small" data-booking="header" href="https://calendly.com/natemitchcook/30min?utm_campaign=nate_services&amp;utm_content=header&amp;utm_source=natemitchcook.com&amp;utm_medium=referral" target="_blank" rel="noopener">Book a free call</a></nav>
 </div></header>
 <main id="main">
   <section class="hero" aria-labelledby="headline">
@@ -223,7 +223,7 @@
         <p class="eyebrow">Independent AI consulting</p>
         <h1 id="headline">Spend less time<br>on <em>repetitive work.</em></h1>
         <p class="lead">I’m Nate Cook, a product leader who writes software. I use AI to automate routine tasks and connect the tools your team already uses.</p>
-        <a class="action" href="https://calendly.com/natemitchcook/30min" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#cal"/></svg>Book a free 30-minute call</a>
+        <a class="action" data-booking="hero" href="https://calendly.com/natemitchcook/30min?utm_campaign=nate_services&amp;utm_content=hero&amp;utm_source=natemitchcook.com&amp;utm_medium=referral" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#cal"/></svg>Book a free 30-minute call</a>
         <p class="helper">Bring one task. Leave with a clear next step.</p>
       </div>
       <section class="example" aria-labelledby="example-title">
@@ -285,10 +285,43 @@
   </section>
   <section class="close"><div class="wrap book">
     <div><h2>What’s slowing your team down?</h2><p>Bring one example to a free 30-minute video call. We’ll walk through it together, and I’ll tell you what I’d change first and why.</p></div>
-    <a class="action" href="https://calendly.com/natemitchcook/30min" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#cal"/></svg>Book a free 30-minute call</a>
+    <a class="action" data-booking="footer" href="https://calendly.com/natemitchcook/30min?utm_campaign=nate_services&amp;utm_content=footer&amp;utm_source=natemitchcook.com&amp;utm_medium=referral" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#cal"/></svg>Book a free 30-minute call</a>
   </div></section>
 </main>
 <footer class="wrap foot"><span>Nate Cook · New York City</span><a href="#main">Back to top</a></footer>
+<script>
+(() => {
+  // Keep the campaign and button labels in the links, even without JavaScript.
+  // Forward only simple source and medium labels, never a full referrer or URL.
+  const query = new URLSearchParams(location.search);
+  function label(key) {
+    const value = query.get(key) || '';
+    return /^[a-z0-9][a-z0-9_.-]{0,63}$/i.test(value) ? value.toLowerCase() : '';
+  }
+  function referringSite() {
+    if (!document.referrer) return '';
+    try {
+      const { hostname, protocol } = new URL(document.referrer);
+      if (!/^https?:$/.test(protocol)) return '';
+      const host = hostname.replace(/^www\./, '');
+      if (/^[a-z0-9.-]+\.[a-z]{2,24}$/.test(host) && host.length <= 100 &&
+          !/\.(?:local|internal|lan|localhost)$/.test(host)) return host;
+    } catch { /* The referrer is unavailable. */ }
+    return '';
+  }
+  const taggedSource = label('utm_source');
+  const referrer = referringSite();
+  const source = taggedSource || referrer || 'direct_or_unknown';
+  const medium = label('utm_medium') || (taggedSource ? 'campaign' : referrer ? 'referral' : 'unknown');
+  const links = document.querySelectorAll('a[data-booking]');
+  for (const link of links) {
+    const url = new URL(link.href);
+    url.searchParams.set('utm_source', source);
+    url.searchParams.set('utm_medium', medium);
+    link.href = url.href;
+  }
+})();
+</script>
 <script>
 (() => {
   const byId=id=>document.getElementById(id);
