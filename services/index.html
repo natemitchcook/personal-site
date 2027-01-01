@@ -21,139 +21,504 @@
   <meta name="twitter:description" content="Bring one repetitive task to a free 30-minute call. We’ll look at how to connect your tools, reduce errors and decide where AI can help.">
   <meta name="twitter:image" content="https://natemitchcook.com/services/nate-cook-ai-consulting-v1.jpg">
   <meta name="twitter:image:alt" content="Nate Cook, AI consulting and integrations. Free 30-minute consultation. Illustrated portrait against the New York skyline.">
+
   <link rel="icon" type="image/png" href="/favicon.png">
   <style>
-    :root {color-scheme:light;--ink:#171717;--body:#525252;--muted:#737373;--line:#e5e5e5;--wash:#f5f5f5;--paper:#fff}
-    *,*::before,*::after{box-sizing:border-box}
-    html{scroll-padding-top:24px}
-    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    .container{max-width:900px;margin:0 auto;padding:40px 24px 64px}
-    h1,h2,h3,p{margin:0}
-    h1,h2,h3{font-weight:500;letter-spacing:-.025em;line-height:1.22}
-    h1{font-size:clamp(30px,5.25vw,48px);max-width:660px;letter-spacing:-.045em}
-    h2{font-size:26px;letter-spacing:-.03em}
-    h3{font-size:18px}
-    p{color:var(--body)}
-    a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:4px}
-    a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
-    .skip{position:absolute;top:8px;left:8px;transform:translateY(-150%);background:var(--paper);padding:12px;z-index:10}
-    .skip:focus{transform:none}
-    header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 0 20px;border-bottom:1px solid var(--line)}
-    .wordmark{font-size:16px;font-weight:600;text-decoration:none;letter-spacing:-.025em}
-    header nav{display:flex;align-items:center;gap:24px;font-size:14px}
-    header nav a{text-decoration:none}
-    header nav a:hover{text-decoration:underline}
-    .hero{padding:64px 0 40px;display:grid;grid-template-columns:minmax(0,1fr) 132px;gap:32px;align-items:center}
-    .eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
-    .lead{font-size:18px;line-height:1.65;max-width:620px;margin-top:20px}
-    .actions{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin-top:28px}
-    .button{display:inline-flex;min-height:48px;align-items:center;justify-content:center;border:1px solid var(--ink);border-radius:6px;padding:12px 20px;background:var(--ink);color:var(--paper);font-size:15px;font-weight:500;text-decoration:none}
-    .button:hover{background:#525252;border-color:#525252}
-    .subtle{font-size:14px;color:var(--muted)}
-    .portrait{width:132px;height:132px;object-fit:cover;border-radius:50%}
-    .proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:24px 0 28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-    .proof strong{display:block;font-size:24px;font-weight:500;letter-spacing:-.03em;line-height:1.2}
-    .proof span{display:block;color:var(--body);font-size:14px;margin-top:8px;line-height:1.45}
-    section{padding:52px 0;border-bottom:1px solid var(--line)}
-    .section-intro{max-width:620px;margin-top:12px}
-    .services{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:0}
-    .services li{display:grid;grid-template-columns:48px minmax(0,1fr) 1.22fr;gap:16px;padding:20px 0;border-top:1px solid var(--line);align-items:start}
-    .num{font-size:13px;font-variant-numeric:tabular-nums;color:var(--muted);padding-top:3px}
-    .services li p{font-size:15px;line-height:1.6}
-    .workflow{padding:24px;background:var(--wash);border-radius:8px;margin-top:28px}
-    .workflow figcaption{font-size:13px;font-weight:600;margin-bottom:20px}
-    .flow{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0;margin:0}
-    .flow li{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:16px;min-width:0}
-    .flow .stage{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:8px}
-    .flow strong{display:block;font-size:15px;font-weight:500;margin-bottom:4px}
-    .flow p{font-size:14px;line-height:1.45}
-    .examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:28px 0 0}
-    .examples p{font-size:14px;line-height:1.55;margin-top:8px}
-    .about{display:grid;grid-template-columns:1fr 1.6fr;gap:32px;align-items:start}
-    .about p+p{margin-top:12px}
-    .about a{display:inline-block;margin-top:16px;font-size:14px;font-weight:500}
-    .consult{border:0;padding:48px 0 0}
-    .consult-card{background:var(--ink);color:var(--paper);padding:32px;border-radius:8px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
-    .consult-card .eyebrow,.consult-card p{color:#e5e5e5}
-    .consult-card p{font-size:15px;max-width:520px;margin-top:12px}
-    .consult-card .button{background:var(--paper);color:var(--ink);border-color:var(--paper);white-space:normal;text-align:center}
-    .consult-card .button:hover{background:var(--line)}
-    .consult-card .button:focus-visible{outline-color:var(--paper)}
-    footer{padding-top:28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
-    @media(max-width:640px){
-      .container{padding:24px 20px 40px}
-      header nav{gap:16px} .hero{padding:40px 0 32px;display:flex;flex-direction:column-reverse;align-items:flex-start;gap:20px}
-      .portrait{width:84px;height:84px}.eyebrow{margin-bottom:12px}.lead{font-size:16px;margin-top:16px}
-      .actions{margin-top:24px}.proof{gap:12px;padding:20px 0}.proof strong{font-size:22px}.proof span{font-size:13px}
-      section{padding:36px 0} h2{font-size:22px}
-      .services li{grid-template-columns:32px 1fr;gap:6px 12px;padding:16px 0}
-      .services li p{grid-column:2}
-      .workflow{padding:16px;margin:24px 0 0}.flow{grid-template-columns:1fr}
-      .examples{grid-template-columns:1fr;gap:20px}.about{grid-template-columns:1fr;gap:12px}
-      .consult{padding-top:32px}.consult-card{padding:24px;grid-template-columns:1fr;gap:20px}.consult-card .button{justify-self:start}
-    }
+  @font-face{font-family:DM;src:url(/services/dm-sans-regular-v1.woff) format("woff");font-display:swap}
+  @font-face{font-family:DM;src:url(/services/dm-sans-bold-v1.woff) format("woff");font-weight:700;font-display:swap}
+  @font-face{font-family:Fraunces;src:url(/services/fraunces-regular-v1.woff) format("woff");font-display:swap}
+  @font-face{font-family:Fraunces;src:url(/services/fraunces-italic-v1.woff) format("woff");font-style:italic;font-display:swap}
+  :root{--ink:#112824;--text:#394a48;--muted:#50635e;--accent:#005e4d;--deep:#064f43;--paper:#fcfaf5;--rule:#dadfd7;--light:#edf5ef;color-scheme:light}
+  *{box-sizing:border-box}
+  html{scroll-padding-top:1.5rem}
+  body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 DM,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,p,ul,ol,figure{margin:0}
+  h1,h2,.stat b,.amount{font:400 3rem/1.08 Fraunces,Georgia,serif;letter-spacing:-.046em}
+  h3{font:700 1.35rem/1.22 DM,Arial,sans-serif;letter-spacing:-.04em}
+  em{color:var(--accent)}
+  p{color:var(--text)}
+  ul,ol{padding:0;list-style:none}
+  a{color:inherit;text-underline-offset:.25em}
+  a:hover{color:var(--accent)}
+  a,button,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  button,summary{font:inherit;color:inherit;cursor:pointer}
+  button{border:0;background:none;padding:0}
+  :focus-visible{outline:3px solid #c67918;outline-offset:4px}
+  [hidden]{display:none!important}
+  ::selection{background:#c9e8d7;color:var(--ink)}
+  .wrap{width:min(86%,73rem);margin-inline:auto}
+  .icon{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;display:inline-block;vertical-align:middle}
+  .skip{position:absolute;left:1rem;top:-5rem;z-index:10;background:white;padding:.75rem}
+  .skip:focus{top:.5rem}
+  header{border-bottom:1px solid #203d3220}
+  .mast,.brand,nav,.action,.eyebrow,.demo-head,.step,.rail,.signal,.stat,.book,.foot{display:flex;align-items:center}
+  .mast,.demo-head,.rail,.book,.foot{justify-content:space-between}
+  .mast{height:5.5rem}
+  .brand,nav a,.action{text-decoration:none}
+  .brand{font-size:1.4rem;font-weight:700;letter-spacing:-.055em;gap:.75rem}
+  .brand img,.bio img{border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px #1027201c}
+  nav{gap:2.2rem;font-size:.975rem;letter-spacing:-.015em}
+  nav a:not(.action):hover{text-decoration:underline}
+  .action{display:inline-flex;justify-content:center;gap:.7rem;background:var(--deep);color:white;min-height:3.4rem;padding:.85rem 1.55rem;border-radius:999px;font-weight:700;font-size:1rem;line-height:1.3;text-align:center;letter-spacing:-.018em;transition:background .16s,color .16s}
+  .action:hover{background:#053a32;color:white}
+  .small{font-size:.925rem;padding:.64rem 1.16rem;min-height:2.65rem;border:1px solid #35695b;background:transparent;color:var(--deep)}
+  .hero{position:relative;isolation:isolate}
+  .scene{width:100%;pointer-events:none;position:absolute;inset:auto 0 0;height:clamp(20.4rem,30.4vw,30.75rem);object-fit:fill;object-position:center bottom;mask-image:linear-gradient(transparent,#000 45%);z-index:-1}
+  .opening{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(24.7rem,1fr);gap:5.5%;align-items:center;padding:clamp(3rem,5.1vw,5.6rem) 0 clamp(11rem,15.35vw,15.4rem)}
+  .eyebrow{font-size:.78rem;font-weight:700;line-height:1.45;letter-spacing:.145em;text-transform:uppercase;color:var(--accent);gap:.75rem}
+  .eyebrow:before{content:"";width:1.9rem;height:2px;background:currentColor}
+  h1{font-size:clamp(3.2rem,5.42vw,4.64rem);margin:1.32rem 0 1.35rem;line-height:1.04;letter-spacing:-.052em}
+  h1 em{letter-spacing:-.055em}
+  .lead{font-size:clamp(1.08rem,1.43vw,1.23rem);line-height:1.55;letter-spacing:-.016em;max-width:31rem;text-wrap:pretty}
+  .intro .action{margin-top:1.9rem}
+  .helper{font-size:.94rem;letter-spacing:-.008em;margin-top:.87rem;color:var(--muted);text-wrap:pretty}
+  .example{background:#fffefb;border-radius:1.25rem;border:1px solid #d9dfd7;box-shadow:0 20px 46px -20px #203e3445,0 3px 10px #203e3409;overflow:hidden;align-self:center}
+  .demo-head{padding:1.35rem 1.6rem 1rem;gap:1rem}
+  .demo-head h2{font:700 1.13rem/1.4 DM,sans-serif;letter-spacing:-.032em;display:flex;align-items:center;gap:.7rem}
+  .demo-head .icon{color:var(--accent);width:1.4rem;height:1.4rem}
+  .demo-head small{color:var(--muted);font-size:.78rem;font-variant-numeric:tabular-nums}
+  .choices{display:flex;background:#f1f2ed;border-radius:.64rem;border:1px solid #e9ede5;margin:0 1.5rem;padding:.22rem;gap:.12rem}
+  .choices button{flex:1;min-height:2.2rem;font-size:.9rem;font-weight:700;letter-spacing:-.016em;color:#54605c;border-radius:.46rem;padding:.18rem .25rem}
+  .choices button:hover{color:var(--accent);background:#f8f9f6}
+  .choices [aria-pressed=true]{color:var(--deep);background:white;box-shadow:0 1px 4px #1d3c3230}
+  .trail{padding:1.43rem 1.6rem;display:grid;gap:1.26rem}
+  .step{position:relative;gap:1rem}
+  .step:not(:last-child):before{content:"";height:calc(100% - 1.15rem);position:absolute;left:1.27rem;top:calc(50% + 1.3rem);border-left:1.5px dashed #b4c5bd}
+  .disc{width:2.6rem;height:2.6rem;display:grid;place-items:center;flex-shrink:0;border-radius:50%;color:#226751;background:#e9f3eb;z-index:1}
+  .step:first-child .disc{color:#3b6283;background:#eaf1f7}
+  .step:last-child .disc{background:#fff0d7;color:#995711}
+  .step strong,.signal,.reply h3{font-size:1rem;letter-spacing:-.02em;font-weight:700}
+  .step strong{display:block;line-height:1.4}
+  .step p,.reply p,.complete p{font-size:.92rem;margin-top:.14rem;line-height:1.42;color:var(--muted)}
+  .rail{padding:1rem 1.6rem;border-top:1px solid #dce6db;background:#f2f7f2;gap:.55rem}
+  .signal{color:#235848;gap:.55rem;font-size:.91rem}
+  .signal .icon{width:1.08rem;height:1.08rem}
+  .ghost{flex-shrink:0;border-radius:.56rem;padding:.58rem .96rem;color:#0a5845;background:#fff;border:1px solid #b7cdc1;font-size:.91rem;font-weight:700;line-height:1.35}
+  .ghost:hover{background:#e2f0e6;border-color:#729989}
+  .reply,.complete{padding:1.45rem 1.65rem;min-height:15rem;align-content:center}
+  .reply p{color:var(--text);margin-top:.95rem;font-size:1rem;line-height:1.55}
+  .reply small{display:block;margin-top:1rem;font-size:.85rem;color:#61716c}
+  .complete{text-align:center}
+  .complete .disc{margin:0 auto 1rem}
+  .complete p{margin-top:.5rem}
+  .approve{color:white;background:var(--deep);border-color:var(--deep)}
+  .approve:hover{background:#073e32}
+  .back{font-size:.9rem;color:var(--deep);text-decoration:underline;text-underline-offset:.25em;min-height:2.5rem}
+  .proof{background:#fffefb;border-block:1px solid #132e241f}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);padding:2.15rem 0}
+  .stat{gap:1.05rem;justify-content:center}
+  .stat+.stat{border-left:1px solid var(--rule)}
+  .stat .icon{width:2.1rem;height:2.1rem;stroke-width:1.28;color:#226854}
+  .stat b{display:block;font-size:1.85rem;letter-spacing:-.04em}
+  .stat span{display:block;font-size:.93rem;color:var(--muted);margin-top:.28rem}
+  .section{padding-block:5.6rem}
+  .section h2,.bio h2{font-size:clamp(2.15rem,3.4vw,3.3rem);margin-top:1rem;text-wrap:balance}
+  .offer{display:grid;grid-template-columns:.85fr 1.15fr;gap:7%}
+  .offer p:not(.eyebrow),.case p:not(.eyebrow),.bio p:not(.eyebrow),.book p{font-size:1.1rem;line-height:1.6;letter-spacing:-.01em;margin-top:1.3rem;max-width:36rem;text-wrap:pretty}
+  .offers{border-top:1px solid var(--rule)}
+  details{border-bottom:1px solid var(--rule)}
+  summary{display:flex;gap:1rem;justify-content:space-between;align-items:center;list-style:none;font-weight:700;letter-spacing:-.032em;font-size:1.3rem;padding:1.28rem 0}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";color:var(--accent);font-weight:400;font-size:1.68rem;line-height:1}
+  details[open] summary:after{content:"−"}
+  summary:hover{color:var(--accent)}
+  .offers details p:not(.eyebrow){font-size:1.03rem;margin:0 1.6rem 1.5rem 0}
+  .work{background:#e9f2ec}
+  .case,.bio{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}
+  .case figure{border-left:1px solid #b9cfc1;padding-left:15%}
+  .case figcaption{font-weight:700;letter-spacing:-.02em;margin-bottom:1.1rem}
+  .duration{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;color:var(--text)}
+  .duration b{font-weight:700;color:var(--ink)}
+  .bar{height:1rem;border-radius:4px;background:#cfded4;margin-top:.55rem}
+  .bar+.duration{margin-top:1.3rem}
+  .bar span{display:block;height:100%;border-radius:4px;background:#65897d;width:100%}
+  .bar:last-child span{background:var(--accent);width:3.3333%}
+  .bio{grid-template-columns:.78fr 1.22fr;gap:7%}
+  .bio img{width:min(82%,19.5rem);height:auto;justify-self:center}
+  .bio a{display:inline-block;margin-top:1.4rem;font-weight:700;color:var(--accent)}
+  .close{background:#103f36;color:white}
+  .book{gap:3rem;padding-block:4.5rem}
+  .book h2{font-size:clamp(2rem,3vw,3.1rem)}
+  .book p{color:#e1eee7;max-width:37rem;margin-top:.9rem}
+  .book .action{background:#fffdf6;color:#123e34;flex-shrink:0}
+  .book .action:hover{background:#d7ebdf}
+  .foot{gap:1rem;padding-block:1.65rem;font-size:.94rem;color:var(--muted)}
+  .foot a{text-decoration:none;font-weight:700}
+  .foot a:hover{text-decoration:underline}
+  @media(max-width:74rem){
+    .wrap{width:90%}.opening{gap:4%}nav{gap:1.7rem}
+    .step{gap:.76rem}.step p{font-size:.88rem}
+    .trail,.demo-head,.rail{padding-inline:1.25rem}.choices{margin-inline:1.15rem}
+    .stat{gap:.78rem}.stat span{font-size:.86rem}
+  }
+  @media(max-width:61rem){
+    .wrap{width:91%}.opening{grid-template-columns:1fr 1fr;gap:3%;padding-bottom:10.8rem}
+    h1{font-size:5.45vw}.lead{font-size:1.04rem}
+    .stat .icon{display:none}.stat b{font-size:1.7rem}
+    .intro .helper{max-width:21rem}
+    .choices button{font-size:.845rem}.signal{font-size:.86rem}
+    .scene{height:19.8rem;object-fit:cover}
+    .section{padding-block:4.6rem}.offer,.case{gap:5%}.case figure{padding-left:10%}
+  }
+  @media(max-width:51rem){
+    .wrap{width:min(89.5%,36rem)}
+    .mast{height:4.55rem}.brand{font-size:1.2rem;gap:.52rem}.brand img{width:2.35rem;height:2.35rem}
+    nav a:not(.action){display:none}.small{font-size:.875rem;min-height:2.45rem;padding:.6rem 1rem}
+    .opening,.offer,.case,.bio{grid-template-columns:1fr;gap:2.3rem}
+    .opening{padding:3rem 0 8.2rem}
+    h1{font-size:clamp(2.32rem,10.5vw,3.9rem);margin:1rem 0 1.24rem;line-height:1.07}
+    .eyebrow{font-size:.75rem;letter-spacing:.12em;gap:.55rem}.eyebrow:before{width:1.55rem}
+    .intro .action{margin-top:1.38rem;min-height:3.1rem}
+    .intro .helper{max-width:none;margin-top:.78rem;font-size:.9rem}
+    .scene{height:18.8rem;object-fit:cover;background-position:50% bottom}
+    .stats{padding-block:1.65rem}.stat{text-align:center;padding:0 .5rem}.stat b{font-size:1.35rem}.stat span{font-size:.82rem;line-height:1.36}
+    .section{padding-block:3.6rem}
+    .case figure{border:none;padding:0}
+    .bio img{width:8.2rem;justify-self:start}.bio{gap:1.8rem}
+    .book{align-items:start;flex-direction:column;gap:1.7rem;padding-block:3rem}
+    .foot{font-size:.88rem;flex-wrap:wrap}
+    .offer p:not(.eyebrow),.case p:not(.eyebrow),.bio p:not(.eyebrow),.book p{font-size:1.03rem;margin-top:1rem}
+  }
+  @media(max-width:29rem){
+    .intro .action,.book .action{width:100%;padding-inline:.7rem}
+    .trail,.demo-head,.rail,.reply,.complete{padding-inline:1rem}
+    .choices{margin-inline:.9rem}.demo-head h2{font-size:1.05rem}
+    .step strong{font-size:.97rem}.rail{flex-wrap:wrap}.choices button:first-child{flex:1.28}.ghost{padding:.6rem .74rem}
+    .signal{gap:.38rem}.stat{padding:0 .3rem}.stat span{max-width:6.5rem;margin-inline:auto}.stat b{font-size:1.19rem}.stat span{font-size:.79rem}
+    .stat:last-child b{margin:auto}
+    .stats{align-items:start}.intro .helper{text-align:center}
+    .foot{gap:.6rem}
+  }
+  @media(max-width:23rem){
+    .action{font-size:.93rem}.small{font-size:.8rem;padding-inline:.77rem}.stat b{font-size:1.03rem}
+    h1{font-size:10vw}.choices button{font-size:.81rem;padding-inline:.15rem}.choices button:first-child{flex:1.38}
+    .signal .icon{display:none}.signal{font-size:.81rem}.ghost{font-size:.84rem;padding-inline:.6rem}.rail{padding-inline:.7rem;gap:.25rem}.demo-head small{display:none}
+  }
+  @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
   </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="container">
-  <header>
-    <a class="wordmark" href="/">Nate Cook</a>
-    <nav aria-label="Main navigation"><a href="#work">Services</a><a href="https://calendly.com/natemitchcook/30min">Consultation</a></nav>
-  </header>
-  <main id="main">
-    <div class="hero">
-      <div>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M16 3v4M8 3v4M3 10h18m-13 4h1m3 0h1m3 0h.2M8 17h1m3 0h1"/></symbol>
+  <symbol id="route" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><path d="M6.5 10v5a2.5 2.5 0 0 0 2.5 2.5h5M17 3v6m-3-3h6"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.4" y="4.7" width="19.2" height="14.6" rx="2.6"/><path d="m3.5 6.4 7 5.1q1.5 1.1 3 0l7-5.1"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M10 3q.8 8 8 9-7.2 1-8 9-1-8-8-9 7-1 8-9Zm8 0v5m-2.5-2.5h5M19 16v4m-2-2h4"/></symbol>
+  <symbol id="flag" viewBox="0 0 24 24"><path d="M5 21V4m0 0c5-5 9 4 15 0v10c-6 4-10-5-15 0"/></symbol>
+  <symbol id="review" viewBox="0 0 24 24"><path d="M13 5H5a2 2 0 0 0-2 2v12q0 2 2 2h12a2 2 0 0 0 2-2v-8M10 12l8-8a2.13 2.13 0 1 1 3 3l-8 8-4 1z"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="m2.2 7 9.8-5 9.8 5-9.8 5zM2.2 12l9.8 5 9.8-5M2.2 17l9.8 5 9.8-5"/></symbol>
+  <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M1.5 21v-2.4c0-3.1 2.6-4.6 5-4.6h5c2.8 0 5 1.7 5 4.6V21M16 3.4c4 1 4 6.1 0 7.3M18 14.5c3 .6 4.5 2.1 4.5 4.5v2"/></symbol>
+  <symbol id="map" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+</svg>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap mast">
+  <a href="https://natemitchcook.com/" class="brand"><img src="/profile.png" width="44" height="44" alt="">Nate Cook</a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a class="action small" href="https://calendly.com/natemitchcook/30min" target="_blank" rel="noopener">Book a free call</a></nav>
+</div></header>
+<main id="main">
+  <section class="hero" aria-labelledby="headline">
+    <img aria-hidden="true" alt="" class="scene" src="/services/central-park-v1.webp">
+    <div class="wrap opening">
+      <div class="intro">
         <p class="eyebrow">Independent AI consulting</p>
-        <h1>Make the work you already do easier.</h1>
-        <p class="lead">I help businesses understand their daily workflows, adopt the right AI tools and build custom software that makes work faster, more accurate and easier to manage.</p>
-        <div class="actions"><a class="button" href="https://calendly.com/natemitchcook/30min">Free 30-minute consultation</a><span class="subtle">Bring one workflow you want to improve.</span></div>
+        <h1 id="headline">Spend less time<br>on <em>repetitive work.</em></h1>
+        <p class="lead">I’m Nate Cook, a product leader who writes software. I use AI to automate routine tasks and connect the tools your team already uses.</p>
+        <a class="action" href="https://calendly.com/natemitchcook/30min" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#cal"/></svg>Book a free 30-minute call</a>
+        <p class="helper">Bring one task. Leave with a clear next step.</p>
       </div>
-      <img class="portrait" src="/profile.png" alt="Nate Cook" width="132" height="132">
+      <section class="example" aria-labelledby="example-title">
+        <div class="demo-head"><h2 id="example-title"><svg class="icon" aria-hidden="true"><use href="#route"/></svg>Example workflow</h2><small id="count">1 of 3</small></div>
+        <div class="choices" role="group" aria-label="Choose a sample workflow">
+          <button type="button" aria-pressed="true" aria-controls="preview">Bid requests</button>
+          <button type="button" aria-pressed="false" aria-controls="preview">Invoices</button>
+          <button type="button" aria-pressed="false" aria-controls="preview">Support</button>
+        </div>
+        <div id="preview" aria-live="polite" aria-atomic="true">
+          <div id="steps">
+            <ol class="trail">
+              <li class="step"><span class="disc"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></span><div><strong>Bid request received</strong><p>Office renovation on West 72nd Street</p></div></li>
+              <li class="step"><span class="disc"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg></span><div><strong>AI extracts the details</strong><p>Electrical work · Bid due Friday at 3 PM</p></div></li>
+              <li class="step"><span class="disc"><svg class="icon" aria-hidden="true"><use href="#flag"/></svg></span><div><strong>Missing document flagged</strong><p>The lighting plan wasn’t attached.</p></div></li>
+            </ol>
+            <div class="rail"><span class="signal"><svg class="icon" aria-hidden="true"><use href="#review"/></svg>Ready for your review</span><button type="button" class="ghost" id="show">View draft</button></div>
+          </div>
+          <div id="draft" hidden>
+            <div class="reply"><h3 tabindex="-1"></h3><p></p><small>Sample reply only. No email will be sent.</small></div>
+            <div class="rail"><button class="back" type="button" id="return">Back to steps</button><button class="ghost approve" type="button" id="approve">Approve draft</button></div>
+          </div>
+          <div id="done" hidden>
+            <div class="complete"><span class="disc"><svg aria-hidden="true" class="icon"><use href="#ok"/></svg></span><h3 tabindex="-1">Draft approved</h3><p>This demo stops at your decision. Nothing was sent.</p></div>
+            <div class="rail"><button class="back" type="button" id="reset">Start over</button><button class="ghost" type="button" id="next">Next example</button></div>
+          </div>
+        </div>
+      </section>
     </div>
-    <div class="proof" aria-label="Experience highlights">
-      <div><strong>15 years</strong><span>Building software and products</span></div>
-      <div><strong>8+ teams</strong><span>Enterprise AI adoption experience</span></div>
-      <div><strong>NYC based</strong><span>Working with businesses remotely</span></div>
+  </section>
+  <div class="proof"><ul class="wrap stats" aria-label="Experience and location">
+    <li class="stat"><svg class="icon" aria-hidden="true"><use href="#layers"/></svg><div><b>15 years</b><span>Building digital products</span></div></li>
+    <li class="stat"><svg class="icon" aria-hidden="true"><use href="#people"/></svg><div><b>8+ teams</b><span>Adopted my AI search tool</span></div></li>
+    <li class="stat"><svg class="icon" aria-hidden="true"><use href="#map"/></svg><div><b>NYC based</b><span>Available remotely</span></div></li>
+  </ul></div>
+  <section class="wrap section offer" id="services">
+    <div><p class="eyebrow">Services</p><h2>How I can help</h2><p>We’ll start with a task your team does every week. I’ll help you decide whether to change the process, connect existing tools, or build something new.</p></div>
+    <div class="offers">
+      <details open><summary>Workflow review</summary><p>Walk me through a recent job, from the first email to the final handoff. You’ll get a shortlist of changes ranked by effort and likely impact, with one to try first.</p></details>
+      <details><summary>AI setup and integrations</summary><p>If your team copies details between inboxes, spreadsheets, and other tools, I’ll connect them and test the new process with your team. You’ll get a working integration and a guide to running it.</p></details>
+      <details><summary>Custom software pilot</summary><p>When an existing tool falls short, I’ll build a small working version for one team. We’ll compare time and errors against your current process before you decide whether to expand it.</p></details>
     </div>
-    <section id="work" aria-labelledby="services-heading">
-      <h2 id="services-heading">How I can help</h2>
-      <p class="section-intro">We'll start with how your business actually runs. Then we'll decide whether a tool you already have, a new service or custom software is the best fit.</p>
-      <ol class="services">
-        <li><span class="num">01</span><h3>Workflow discovery</h3><p>Find where time is lost, errors happen and information gets stuck. Prioritize the changes worth making.</p></li>
-        <li><span class="num">02</span><h3>AI adoption</h3><p>Choose and configure tools for your team, connect existing systems and establish practical guidance for using AI responsibly.</p></li>
-        <li><span class="num">03</span><h3>Custom software</h3><p>Build and test purpose-built agents, automations, integrations and internal applications when existing tools are not enough.</p></li>
-      </ol>
-    </section>
-    <section aria-labelledby="examples-heading">
-      <h2 id="examples-heading">What that could look like</h2>
-      <p class="section-intro">For a team handling incoming requests, AI can organize the information while people remain responsible for the important decisions.</p>
-      <figure class="workflow">
-        <figcaption>Example workflow · incoming project requests</figcaption>
-        <ol class="flow">
-          <li><span class="stage">01 · Receive</span><strong>Email &amp; documents</strong><p>Collect the request and supporting files.</p></li>
-          <li><span class="stage">02 · Prepare</span><strong>Structured draft</strong><p>Extract details, flag gaps and attach sources.</p></li>
-          <li><span class="stage">03 · Review</span><strong>Human decision</strong><p>Approve, correct and pass the request into your existing system.</p></li>
-        </ol>
-      </figure>
-      <ul class="examples">
-        <li><h3>Operations &amp; finance</h3><p>Summarize documents, prepare estimates and reconcile information across tools.</p></li>
-        <li><h3>Customer experience</h3><p>Answer common questions from approved information and route requests to the right people.</p></li>
-        <li><h3>Internal knowledge</h3><p>Help employees find reliable answers in company documents, with the right access controls.</p></li>
-      </ul>
-    </section>
-    <section class="about" aria-labelledby="about-heading">
-      <div><p class="eyebrow">About me</p><h2 id="about-heading">A product builder who also writes the software.</h2></div>
-      <div><p>I'm Nate Cook. I've spent 15 years building software and leading products, including AI platforms, developer tools, experimentation systems and enterprise adoption.</p><p>Growing up around my family's restaurant business taught me what good service looks like. I bring that perspective to technology: understand the problem, build something useful and measure whether it actually helps.</p><p>I work independently and tailor each engagement to the business and its goals.</p><a href="/">View my experience and projects &rarr;</a></div>
-    </section>
-    <section id="consultation" class="consult" aria-labelledby="consultation-heading">
-      <div class="consult-card">
-        <div><p class="eyebrow">Free · 30 minutes · Remote</p><h2 id="consultation-heading">Let's talk about your workflow.</h2><p>Tell me what your team does today and where you want things to work better. We'll explore what makes sense and whether I can help.</p></div>
-        <a class="button" href="https://calendly.com/natemitchcook/30min">Book your free consultation &rarr;</a>
-      </div>
-    </section>
-  </main>
-  <footer><span>Nate Cook · New York, NY</span><a href="/">Personal website</a></footer>
-</div>
+  </section>
+  <section id="work" class="work"><div class="wrap section case">
+    <div><p class="eyebrow">From my product work</p><h2>From 15 minutes<br>to <em>30 seconds.</em></h2><p>Setting up a test account meant picking the right market and account permissions by hand. I built a browser extension and a command-line tool so teams could simply describe the account they needed.</p></div>
+    <figure><figcaption>Time to set up one test account</figcaption>
+      <div class="duration">Manual setup <b>15 minutes</b></div><div class="bar" aria-hidden="true"><span></span></div>
+      <div class="duration">With the new tool <b>30 seconds</b></div><div class="bar" aria-hidden="true"><span></span></div>
+    </figure>
+  </div></section>
+  <section class="wrap section bio" id="about">
+    <img src="/profile.png" width="500" height="500" alt="Illustrated portrait of Nate Cook in Central Park">
+    <div><p class="eyebrow">About me</p><h2>Hi, I’m Nate.</h2>
+      <p>I grew up around my family’s restaurant business. When I design a new tool, I still ask myself whether it would make someone’s next shift easier.</p>
+      <p>In 15 years building software, I’ve led product teams and written the code myself. For one project, I built an archive that took screenshots automatically, a job that used to take teams hours each week. At least eight teams adopted it to search past versions of the site in plain English.</p>
+      <p>When you hire me, I’m the person who learns your process, builds the solution, and helps your team use it.</p>
+      <a href="https://natemitchcook.com/" target="_blank" rel="noopener">See my experience and projects</a>
+    </div>
+  </section>
+  <section class="close"><div class="wrap book">
+    <div><h2>What’s slowing your team down?</h2><p>Bring one example to a free 30-minute video call. We’ll walk through it together, and I’ll tell you what I’d change first and why.</p></div>
+    <a class="action" href="https://calendly.com/natemitchcook/30min" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#cal"/></svg>Book a free 30-minute call</a>
+  </div></section>
+</main>
+<footer class="wrap foot"><span>Nate Cook · New York City</span><a href="#main">Back to top</a></footer>
+<script>
+(() => {
+  const byId=id=>document.getElementById(id);
+  const rows=[...document.querySelectorAll('.step')];
+  const buttons=[...document.querySelectorAll('.choices button')];
+  const samples=[
+    {steps:rows.map(x=>[x.querySelector('strong').textContent,x.querySelector('p').textContent]),
+      subject:'Re: West 72nd Street bid',reply:'Thanks for sending the plans. Could you share the lighting drawing listed in the scope? We’ll need it to finish the electrical estimate before Friday at 3 PM.'},
+    {steps:[['Supplier invoice received','Invoice #1042 · $2,640'],['AI checks the purchase order','Approved total · $2,400'],['A $240 difference flagged','Delivery is listed twice on the invoice.']],
+      subject:'Re: Invoice #1042',reply:'Thanks for the invoice. We noticed two $240 delivery charges for the same shipment. Could you confirm whether one is a duplicate and send a corrected invoice if needed?'},
+    {steps:[['Customer email received','“Can I move my Thursday appointment?”'],['AI checks the team calendar','Friday at 10 AM or 2 PM is open.'],['Customer preference needed','Thursday stays booked until they confirm.']],
+      subject:'Re: Changing your appointment',reply:'We have openings this Friday at 10 AM and 2 PM. Does either work for you? I’ll keep your Thursday appointment in place until you confirm.'}
+  ];
+  let active=0;
+  function screen(id,focus){
+    for(const x of ['steps','draft','done'])byId(x).hidden=x!==id;
+    if(focus)focus.focus({preventScroll:true});
+  }
+  function select(i){
+    active=i;
+    buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));
+    byId('count').textContent=(i+1)+' of '+samples.length;
+    rows.forEach((row,k)=>{
+      const [head,desc]=samples[i].steps[k];
+      row.querySelector('strong').textContent=head;
+      row.querySelector('p').textContent=desc;
+    });
+    screen('steps');
+  }
+  buttons.forEach((b,i)=>b.addEventListener('click',()=>select(i)));
+  byId('show').onclick=()=>{
+    const subject=document.querySelector('.reply h3');
+    subject.textContent=samples[active].subject;
+    document.querySelector('.reply p').textContent=samples[active].reply;
+    screen('draft',subject);
+  };
+  byId('return').onclick=byId('reset').onclick=()=>screen('steps',byId('show'));
+  byId('approve').onclick=()=>screen('done',document.querySelector('.complete h3'));
+  byId('next').onclick=()=>{select((active+1)%samples.length);buttons[active].focus({preventScroll:true})};
+})();
+</script>
+<!--
+Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-->
 </body>
 </html>
